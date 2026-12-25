@@ -1,0 +1,14 @@
+# MotionMint Studio — Local Browser Video Editor & MP4 Exporter
+
+> A 100% browser-based multi-track video editor built with React 19, TypeScript, Vite, Canvas 2D, Web Audio, IndexedDB, and WebCodecs. No server uploads, no account, and no watermark.
+
+- Live URL: https://motionmint-studio.vercel.app/
+- Repository: https://github.com/TejaPriyan/motionmint-studio
+- Author: Teja Priyan (https://github.com/TejaPriyan)
+
+## Highlights
+- **Multi-Track Timeline**: Ripple main video track plus overlay (animated text & vector stickers) and audio tracks with split, trim, snap, undo/redo (100 steps), and keyboard shortcuts.
+- **15 Editable Templates**: Social, travel, product, events, food, and photo story templates with batch slot filling and procedural placeholder visuals.
+- **Single Unified Renderer**: Preview, thumbnails, and exported frames share one `renderFrame()` pipeline supporting 5 aspect ratios (`9:16`, `16:9`, `1:1`, `4:5`, `3:4`), filters, camera motion, and 8 transitions.
+- **Client-Side Export**: Deterministic frame-by-frame WebCodecs H.264 MP4 muxing (up to 4K, 24–60 fps) plus real-time WebM MediaRecorder fallback with seekable duration fixing.
+- **Portable Backups**: Binary `.motionmint` archive export/import with strict sanitization of embedded thumbnails and placeholder metadata.

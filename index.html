@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#1a1e1d" />
+    <title>MotionMint Studio · Local Browser Video Editor &amp; MP4 Exporter</title>
+    <meta
+      name="description"
+      content="Edit photos, video, and audio on a multi-track timeline with 15 editable templates, animated captions, transitions, and WebCodecs MP4/WebM export — 100% locally in your browser with no account, upload, or watermark."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://motionmint-studio.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://motionmint-studio.vercel.app/" />
+    <meta property="og:site_name" content="MotionMint Studio" />
+    <meta property="og:title" content="MotionMint Studio · Local Browser Video Editor &amp; MP4 Exporter" />
+    <meta
+      property="og:description"
+      content="Multi-track browser video editor with 15 editable templates, animated text, vector stickers, filters, portable .motionmint backups, and local WebCodecs MP4 export."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MotionMint Studio · Local Browser Video Editor" />
+    <meta
+      name="twitter:description"
+      content="Cut clips, add captions and music, and export MP4 or WebM videos up to 4K right in your browser. Zero uploads, zero watermarks."
+    />
+
+    <!-- Structured Data (SEO + GEO + AEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "MotionMint Studio",
+            "url": "https://motionmint-studio.vercel.app/",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Web Browser",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "description": "100% browser-based multi-track video editor with 15 customizable templates, animated typography, vector stickers, transitions, color filters, IndexedDB autosave, portable .motionmint backups, and client-side WebCodecs MP4 / MediaRecorder WebM export.",
+            "author": {
+              "@type": "Person",
+              "name": "Teja Priyan",
+              "url": "https://github.com/TejaPriyan"
+            },
+            "featureList": [
+              "Multi-track video, overlay, and audio timeline",
+              "15 fully editable social, travel, product, and photo story templates",
+              "Frame-accurate WebCodecs H.264 MP4 and WebM export up to 4K",
+              "100% local IndexedDB storage and portable .motionmint project backups",
+              "No sign-up, no server uploads, and no watermark"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does MotionMint Studio upload my videos to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Editing, canvas rendering, WebCodecs MP4 encoding, and IndexedDB project storage all run 100% locally in your browser with zero uploads and no watermark."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What export formats and resolutions are supported?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Export hardware- or software-encoded MP4 (H.264) via WebCodecs up to 4K at 24, 25, 30, or 60 fps, with automatic real-time WebM (VP9/VP8 + Opus) fallback."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do portable .motionmint project backups work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Download any saved project as a single binary .motionmint archive containing your timeline, text, stickers, and media blobs to restore later or move to another device."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I customize every part of the 15 templates?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Every template creates an editable multi-track project where you can swap media slots, edit animated captions, tweak filters and transitions, or change aspect ratios."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>MotionMint Studio needs JavaScript enabled to edit and export video locally in your browser.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
