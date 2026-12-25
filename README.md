@@ -1,6 +1,6 @@
 # MotionMint Studio
 
-**Live App:** [motionmint-studio.vercel.app](https://motionmint-studio.vercel.app/)
+**Live App:** [motionmint-studio-rho.vercel.app](https://motionmint-studio-rho.vercel.app/)
 
 [![CI](https://github.com/TejaPriyan/motionmint-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/TejaPriyan/motionmint-studio/actions/workflows/ci.yml)
 

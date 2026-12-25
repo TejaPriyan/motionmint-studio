@@ -2,7 +2,7 @@
 
 > A 100% browser-based multi-track video editor built with React 19, TypeScript, Vite, Canvas 2D, Web Audio, IndexedDB, and WebCodecs. No server uploads, no account, and no watermark.
 
-- Live URL: https://motionmint-studio.vercel.app/
+- Live URL: https://motionmint-studio-rho.vercel.app/
 - Repository: https://github.com/TejaPriyan/motionmint-studio
 - Author: Teja Priyan (https://github.com/TejaPriyan)
 

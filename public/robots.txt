@@ -22,4 +22,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://motionmint-studio.vercel.app/sitemap.xml
+Sitemap: https://motionmint-studio-rho.vercel.app/sitemap.xml
